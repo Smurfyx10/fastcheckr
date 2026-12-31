@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="Fastcheckr" width="600">
+</p>
+
 # Fastcheckr
 
 A simple, light, text-only root checker for Android.
