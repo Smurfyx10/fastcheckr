@@ -4,7 +4,7 @@
 
 # Fastcheckr
 
-Ultra-light root checker with no trash for Android 4+
+Ultra-light root checker with no trash for Android 4.0+
 
 Fastcheckr checks for root when it starts, no buttons or pop-ups.
 
